@@ -217,8 +217,7 @@ export default function Generator() {
             </h1>
           </div>
           <p className="text-[13px] text-[#697386] leading-snug">
-            Create realistic Stripe-style dashboard screenshots for
-            entertainment.
+            Fake it till you make it.
           </p>
         </div>
 

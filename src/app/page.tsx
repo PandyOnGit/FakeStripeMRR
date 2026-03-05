@@ -247,8 +247,8 @@ export default function LandingPage() {
               transition: "opacity 0.8s 0.5s cubic-bezier(0.4,0,0.2,1), transform 0.8s 0.5s cubic-bezier(0.4,0,0.2,1)",
             }}
           >
-            Create pixel-perfect MRR and Net Volume dashboard screenshots.
-            Customize every detail, generate realistic charts, and export as PNG.
+            Fake it till you make it. Create pixel-perfect MRR and Net Volume
+            dashboard screenshots. Customize every detail and export as PNG.
           </p>
 
           <div

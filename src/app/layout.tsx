@@ -9,7 +9,7 @@ const inter = Inter({
 
 export const metadata: Metadata = {
   title: "Fake Stripe Dashboard Generator",
-  description: "Create realistic Stripe-style MRR & Net Volume screenshots for entertainment purposes.",
+  description: "Fake it till you make it. Create pixel-perfect MRR & Net Volume dashboard screenshots.",
 };
 
 export default function RootLayout({
